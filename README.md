@@ -306,6 +306,10 @@ If you found this project useful for learning Python, Pandas, financial analysis
 
 
 
+https://github.com/user-attachments/assets/db6d77f4-03f3-4d6b-86ff-41e388016909
+
+
+
 
 
 
