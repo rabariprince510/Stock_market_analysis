@@ -302,17 +302,3 @@ If you found this project useful for learning Python, Pandas, financial analysis
 <img width="793" height="547" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/194b53ad-ad76-4f2c-8e2e-b2d30358b869" />
 <img width="649" height="435" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/4d83bdd4-9941-4753-bc03-d067d70ae90a" />
 
-# Video explaining the project is given below:
-
-
-
-https://github.com/user-attachments/assets/db6d77f4-03f3-4d6b-86ff-41e388016909
-
-
-
-
-
-
-
-
-
